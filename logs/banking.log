@@ -1,0 +1,21 @@
+Feb 19, 2026 5:43:25 PM com.bank.model.Account withdraw
+INFO: Withdraw: 1000.0 | Account: A1
+Feb 19, 2026 5:43:25 PM com.bank.model.Account deposit
+INFO: Deposit: 1000.0 | Account: A2
+
+Feb 19, 2026 6:33:20 PM com.bank.model.Account deposit
+INFO: Deposit: 500.0 | Account: ACC1
+Feb 19, 2026 6:33:20 PM com.bank.model.Account withdraw
+INFO: Withdraw: 300.0 | Account: ACC1
+Feb 19, 2026 6:33:36 PM com.bank.model.Account withdraw
+INFO: Withdraw: 2000.0 | Account: A1
+Feb 19, 2026 6:33:36 PM com.bank.model.Account deposit
+INFO: Deposit: 2000.0 | Account: A2
+Feb 19, 2026 6:35:51 PM com.bank.model.Account deposit
+INFO: Deposit: 500.0 | Account: ACC1
+Feb 19, 2026 6:35:51 PM com.bank.model.Account withdraw
+INFO: Withdraw: 300.0 | Account: ACC1
+Feb 19, 2026 6:37:07 PM com.bank.model.Account withdraw
+INFO: Withdraw: 2000.0 | Account: A1
+Feb 19, 2026 6:37:07 PM com.bank.model.Account deposit
+INFO: Deposit: 2000.0 | Account: A2
